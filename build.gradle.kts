@@ -4,7 +4,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 plugins {
     id("org.jetbrains.kotlin.jvm") version "2.4.21"
     id("com.gradleup.shadow") version "9.6.1"
-    id("com.diffplug.spotless") version "8.10.4"
+    id("com.diffplug.spotless") version "8.12.0"
     application
     antlr
 }
@@ -20,13 +20,13 @@ repositories {
 dependencies {
     implementation(platform("org.jetbrains.kotlin:kotlin-bom"))
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
-    implementation("com.github.ajalt.clikt:clikt:5.1.0")
+    implementation("com.github.ajalt.clikt:clikt:5.2.1")
     implementation("org.yaml:snakeyaml:2.7")
 
     // graph drawing
-    implementation("org.eclipse.elk:org.eclipse.elk.core:0.12.1")
-    implementation("org.eclipse.elk:org.eclipse.elk.alg.common:0.12.1")
-    implementation("org.eclipse.elk:org.eclipse.elk.alg.layered:0.12.1")
+    implementation("org.eclipse.elk:org.eclipse.elk.core:0.12.2")
+    implementation("org.eclipse.elk:org.eclipse.elk.alg.common:0.12.2")
+    implementation("org.eclipse.elk:org.eclipse.elk.alg.layered:0.12.2")
 
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
